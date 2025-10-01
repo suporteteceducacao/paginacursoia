@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Curso REDs - Ensino de Matemática</title>
+        <!-- Bootstrap CSS -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+        <!-- Font Awesome -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <!-- Google Fonts -->
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+        <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+        <link rel="stylesheet" type="text/css" href="css/style.css">   
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#" id="logoHome">
+                <i class="fas fa-chalkboard-teacher me-2"></i>Inteligência Artificial
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" id="navHome">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" id="navAbout" data-bs-toggle="modal" data-bs-target="#aboutModal">Sobre</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" id="navModules">Módulos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" id="navContact">Contato</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 hero-content">
+                    <h1 class="hero-title">Curso Inteligência Artifical para o Ensino </h1>
+                    <p class="hero-subtitle">Aprenda estratégias inovadoras para ensinar utilizando Utilizando Intligência Artifical (IA) de forma eficiente e engajadora.</p>
+                    <button id="startCourse" class="btn btn-hero">
+                    <i class="fas fa-play-circle me-2"></i> Começar Agora
+                    </button>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <img src="img/undraw_remote-worker_0l91-removebg-preview.png"
+                    alt="Ilustração Curso Matemática" class="hero-image">
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Seção Sobre -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="section-title">Sobre o Curso</h2>
+                    <p>O curso Inteligencia Artificial para o Ensino foi desenvolvido para capacitar educadores no uso de IA, tornando o ensino mais dinâmico, interativo e eficaz.</p>
+                    <p>Com uma abordagem prática e moderna, o curso oferece ferramentas e estratégias para transformar a experiência de aprendizagem em sala de aula.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Seção Módulos -->
+    <section id="modules" class="modules-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <h2 class="section-title text-center">Módulos do Curso</h2>
+                    <div class="row">
+                        <div class="col-md-4 mb-4">
+                            <div class="card h-100">
+                                <div class="card-body text-center">
+                                    <i class="fas fa-play-circle fa-3x text-primary mb-3"></i>
+                                    <h5 class="card-title">Módulo 1</h5>
+                                    <p class="card-text">Conhecendo a Intligencia Artificial (IA)</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-4">
+                            <div class="card h-100">
+                                <div class="card-body text-center">
+                                    <i class="fas fa-calculator fa-3x text-primary mb-3"></i>
+                                    <h5 class="card-title">Módulo 2</h5>
+                                    <p class="card-text">Em construção</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-4">
+                            <div class="card h-100">
+                                <div class="card-body text-center">
+                                    <i class="fas fa-chart-bar fa-3x text-primary mb-3"></i>
+                                    <h5 class="card-title">Módulo 3</h5>
+                                    <p class="card-text">Em construção</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Seção Contato -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <h2 class="section-title text-center">Entre em Contato</h2>
+                    <form>
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Nome</label>
+                            <input type="text" class="form-control" id="name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">E-mail</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Mensagem</label>
+                            <textarea class="form-control" id="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Interface do Curso -->
+    <div class="course-interface">
+        <!-- Cabeçalho do Curso -->
+        <div class="course-header">
+            <div class="container">
+                <div class="d-flex justify-content-between align-items-center">
+                    <h1 class="course-title">Curso Inteligência Artificial</h1>
+                    <button id="backToHome" class="btn btn-back">
+                    <i class="fas fa-arrow-left me-2"></i> Voltar ao Início
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Conteúdo Principal -->
+        <div class="course-content">
+            <!-- Botão para alternar menu lateral em dispositivos móveis -->
+            <button class="btn-toggle-sidebar">
+            <i class="fas fa-bars"></i>
+            </button>
+            
+            <!-- Menu Lateral -->
+            <div class="sidebar">
+                <button class="toggle-sidebar">
+                <i class="fas fa-chevron-left"></i>
+                </button>
+                
+                <h3 class="module-title">Módulos do Curso</h3>
+                <ul class="module-list">
+                    <li class="module-item active">
+                        <a href="#" class="module-link" data-module="1">
+                            <i class="fas fa-play-circle module-icon"></i>
+                            <span class="module-text">Módulo 1: Introdução a Inteligência Artificial</span>
+                        </a>
+                    </li>
+                    <li class="module-item">
+                        <a href="#" class="module-link" data-module="2">
+                            <i class="fas fa-calculator module-icon"></i>
+                            <span class="module-text">Módulo 2: Em construção</span>
+                        </a>
+                    </li>
+                    <li class="module-item">
+                        <a href="#" class="module-link" data-module="3">
+                            <i class="fas fa-chart-bar module-icon"></i>
+                            <span class="module-text">Módulo 3: Em construção</span>
+                        </a>
+                    </li>
+                    <li class="module-item">
+                        <a href="#" class="module-link" data-module="4">
+                            <i class="fas fa-shapes module-icon"></i>
+                            <span class="module-text">Módulo 4: Em construção</span>
+                        </a>
+                    </li>
+                    <li class="module-item">
+                        <a href="#" class="module-link" data-module="5">
+                            <i class="fas fa-gamepad module-icon"></i>
+                            <span class="module-text">Módulo 5: Em construção</span>
+                        </a>
+                    </li>
+                </ul>
+                
+                <!-- Barra de Progresso -->
+                <div class="module-progress">
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 20%"></div>
+                    </div>
+                    <div class="progress-text">Progresso do Curso: 20%</div>
+                </div>
+            </div>
+            
+            <!-- Área de Conteúdo -->
+            <div class="module-content-area">
+                <!-- Módulo 1 -->
+                <div id="module-1" class="content-section active">
+                    <h2 class="section-title">Módulo 1: Introdução a Inteligência Artificial</h2>
+                    <p>Neste módulo, você será introduzido ao conceito de Inteligência Artificial e sua aplicação no ensino.</p>
+                    
+                    <h3 class="subsection-title">Você sabe o que é Intelência Artificial?</h3>
+                    <p>
+                        A <strong>Inteligência Artificial</strong> (IA) é um campo da <a href="https://pt.wikipedia.org/wiki/Computa%C3%A7%C3%A3o" target="_blank" rel="noopener noreferrer">Computação</a> que desenvolve sistemas capazes de <strong>aprender</strong> e <strong>tomar decisões</strong> de forma autônoma. IA está presente em tecnologias como <a href="https://www.ibm.com/cloud/learn/machine-learning" target="_blank" rel="noopener noreferrer">Machine Learning</a>, <a href="https://deepmind.com/research" target="_blank" rel="noopener noreferrer">Redes Neurais</a> e análise de grandes volumes de dados, revolucionando setores como saúde, educação e indústria.
+                    </p>
+                    <section class="container my-5">
+                        <h3 class="mb-4 fw-bold" style="color: var(--primary)">Objetivos do Módulo</h3>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item d-flex align-items-center gap-2">
+                                <i class="fas fa-check-circle text-success"></i>
+                                Saber o que é <strong>Inteligência Artificial</strong>.
+                                <span tabindex="0" class="ms-2" data-bs-toggle="popover" data-bs-trigger="focus" title="Definição de Inteligência Artificial"
+                                    data-bs-content="Simulação da inteligência humana por máquinas e sistemas computacionais para realizar tarefas inteligentes.">
+                                    <i class="fas fa-question-circle text-primary" style="cursor:pointer;"></i>
+                                </span>
+                            </li>
+                            <li class="list-group-item d-flex align-items-center gap-2">
+                                <i class="fas fa-check-circle text-success"></i>
+                                Conhecer a <strong>evolução da Inteligência Artificial</strong> nas últimas décadas.
+                                <span tabindex="0" class="ms-2" data-bs-toggle="popover" data-bs-trigger="focus" title="Evolução da IA"
+                                    data-bs-content="A inteligência artificial evoluiu desde simples programas nos anos 50 até redes neurais profundas e IA aplicada no dia a dia.">
+                                    <i class="fas fa-question-circle text-primary" style="cursor:pointer;"></i>
+                                </span>
+                            </li>
+                            <li class="list-group-item d-flex align-items-center gap-2">
+                                <i class="fas fa-check-circle text-success"></i>
+                                Diferenciar <strong>tipos de Inteligência Artificial</strong>.
+                                <span tabindex="0" class="ms-2" data-bs-toggle="popover" data-bs-trigger="focus" title="Tipos de IA"
+                                    data-bs-content="IA pode ser classificada como IA estreita (focada em tarefas específicas) e IA geral (capaz de raciocinar em diversas áreas).">
+                                    <i class="fas fa-question-circle text-primary" style="cursor:pointer;"></i>
+                                </span>
+                            </li>
+                            <li class="list-group-item d-flex align-items-center gap-2">
+                                <i class="fas fa-check-circle text-success"></i>
+                                Refletir sobre a <strong>presença da Inteligência Artificial na sociedade</strong>.
+                                <span tabindex="0" class="ms-2" data-bs-toggle="popover" data-bs-trigger="focus" title="IA na Sociedade"
+                                    data-bs-content="A IA já impacta saúde, educação, negócios e levanta questões éticas e sociais relevantes para o futuro.">
+                                    <i class="fas fa-question-circle text-primary" style="cursor:pointer;"></i>
+                                </span>
+                            </li>
+                        </ul>
+                    </section>
+                    <section class="container my-5">
+                        <h2 class="text-center fw-bold mb-4" style="color: var(--primary);">
+                        Infográfico Interativo: Inteligência Artificial
+                        </h2>
+                        <div class="row g-4 justify-content-center">
+                            <div class="col-12 col-md-4">
+                                <div class="card card-custom h-100 border-0" tabindex="0">
+                                    <div class="card-body text-center">
+                                        <h5 class="card-title">Definição</h5>
+                                        <p class="card-text small">
+                                            Simulação da inteligência humana por máquinas para tomar decisões.
+                                        </p>
+                                        <a href="https://pt.wikipedia.org/wiki/Intelig%C3%AAncia_artificial" target="_blank" class="stretched-link"></a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-4">
+                                <div class="card card-custom h-100 border-0" tabindex="0">
+                                    <div class="card-body text-center">
+                                        <h5 class="card-title">Pilares</h5>
+                                        <ul class="small list-unstyled">
+                                            <li><strong>Dados</strong>: informação coletada para treinar sistemas.</li>
+                                            <li><strong>Hardware</strong>: poder computacional para processamento.</li>
+                                            <li><strong>Software</strong>: algoritmos e programas inteligentes.</li>
+                                        </ul>
+                                        <a href="https://www.ibm.com/cloud/learn/what-is-artificial-intelligence" target="_blank" class="stretched-link"></a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-4">
+                                <div class="card card-custom h-100 border-0" tabindex="0">
+                                    <div class="card-body text-center">
+                                        <h5 class="card-title">Aplicações</h5>
+                                        <p class="card-text small">
+                                            Reconhecimento de voz, diagnósticos na saúde, automação, carros autônomos e muito mais.
+                                        </p>
+                                        <a href="https://www.forbes.com/sites/forbestechcouncil/2021/07/06/19-real-world-applications-of-artificial-intelligence-in-an-evolving-world/?sh=13bb530c3aaa" target="_blank" class="stretched-link"></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    
+                    <div class="video-container">
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/V2POyQVQuzA?si=6tQZGQRZImKUZytp" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <h3 class="subsection-title">Tutoriais de apoio</h3>
+                    <div class="row justify-content-center g-4">
+                        <div class="col-12 col-md-6">
+                            <div class="ratio ratio-16x9">
+                                <iframe src="https://www.youtube.com/embed/V2POyQVQuzA?si=6tQZGQRZImKUZytp" title="YouTube video player 1" allowfullscreen></iframe>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-6">
+                            <div class="ratio ratio-16x9">
+                                <iframe width="560" height="315" src="https://www.youtube.com/embed/9HXxn66WpN8?si=HOxsNSa8M5pKPS0U" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <h3 class="subsection-title">Materiais de Apoio</h3>
+                    <div class="resource-card">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <i class="fas fa-file-pdf resource-icon"></i>
+                                <span>Guia Completo de REDs para Matemática</span>
+                            </div>
+                            <button class="btn btn-resource">
+                            <i class="fas fa-download me-1"></i> Baixar PDF
+                            </button>
+                        </div>
+                    </div>
+                    <div class="resource-card">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <i class="fas fa-file-pdf resource-icon"></i>
+                                <span>Guia Completo de REDs para Matemática</span>
+                            </div>
+                            <button class="btn btn-resource">
+                            <i class="fas fa-download me-1"></i> Baixar PDF
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="resource-card">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <i class="fas fa-link resource-icon"></i>
+                                <span>Site com Recursos Gratuitos para Professores</span>
+                            </div>
+                            <button class="btn btn-resource">
+                            <i class="fas fa-external-link-alt me-1"></i> Acessar
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <h3 class="subsection-title">Quiz de Verificação</h3>
+                    <div class="quiz-container">
+                        <p class="quiz-question">1. O que significa a sigla RED?</p>
+                        <div class="quiz-option">a) Recurso Educacional Digital</div>
+                        <div class="quiz-option">b) Recurso Eletrônico Didático</div>
+                        <div class="quiz-option">c) Rede Educacional Digital</div>
+                        <div class="quiz-option">d) Recurso Escolar Digital</div>
+                    </div>
+                </div>
+                
+                <!-- Módulo 2 -->
+                <div id="module-2" class="content-section">
+                    <h2 class="section-title">Módulo 2: REDs para Álgebra</h2>
+                    <p>Explore ferramentas digitais para tornar o ensino de álgebra mais visual, interativo e compreensível.</p>
+                    
+                    <h3 class="subsection-title">Ferramentas Visuais para Equações</h3>
+                    <p>Utilize aplicativos e softwares que permitem visualizar equações e funções de forma dinâmica.</p>
+                    
+                    <div class="video-container">
+                        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Vídeo sobre Álgebra" allowfullscreen></iframe>
+                    </div>
+                    
+                    <h3 class="subsection-title">Materiais de Apoio</h3>
+                    <div class="resource-card">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <i class="fas fa-file-pdf resource-icon"></i>
+                                <span>Atividades Práticas de Álgebra com REDs</span>
+                            </div>
+                            <button class="btn btn-resource">
+                            <i class="fas fa-download me-1"></i> Baixar PDF
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <h3 class="subsection-title">Jogo Interativo</h3>
+                    <div class="resource-card">
+                        <p>Resolva equações de forma divertida com este jogo interativo:</p>
+                        <button class="btn btn-resource">
+                        <i class="fas fa-gamepad me-1"></i> Iniciar Jogo
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Módulo 3 -->
+                <div id="module-3" class="content-section">
+                    <h2 class="section-title">Módulo 3: REDs para Estatística</h2>
+                    <p>Aprenda a utilizar recursos digitais para ensinar estatística de forma mais visual e interativa.</p>
+                    
+                    <h3 class="subsection-title">Visualização de Dados</h3>
+                    <p>Ferramentas para criar gráficos e visualizações que facilitam o entendimento de conceitos estatísticos.</p>
+                    
+                    <div class="video-container">
+                        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Vídeo sobre Estatística" allowfullscreen></iframe>
+                    </div>
+                    
+                    <h3 class="subsection-title">Materiais de Apoio</h3>
+                    <div class="resource-card">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <i class="fas fa-file-pdf resource-icon"></i>
+                                <span>Coleção de Datasets para Prática</span>
+                            </div>
+                            <button class="btn btn-resource">
+                            <i class="fas fa-download me-1"></i> Baixar PDF
+                            </button>
+                        </div>
+                    </div>
+                    <h3 class="subsection-title">Cards de Apoio</h3>
+                    <!-- Div para os Cards Flip -->
+                    <div class="flip-card-container">
+                        <!-- Card 1 -->
+                        <div class="flip-card" onclick="this.classList.toggle('flipped')">
+                            <div class="flip-card-inner">
+                                <div class="flip-card-front">
+                                    <i class="fas fa-question-circle fa-3x"></i>
+                                    <h3>O que são REDs?</h3>
+                                    <p>Clique para descobrir</p>
+                                </div>
+                                <div class="flip-card-back">
+                                    <h3>Recursos Educacionais Digitais</h3>
+                                    <p>REDs são materiais de ensino em formato digital que podem ser adaptados para diferentes contextos educacionais.</p>
+                                    <a href="#" class="btn-flip">Saiba mais</a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Card 2 -->
+                        <div class="flip-card" onclick="this.classList.toggle('flipped')">
+                            <div class="flip-card-inner">
+                                <div class="flip-card-front">
+                                    <i class="fas fa-lightbulb fa-3x"></i>
+                                    <h3>Vantagens</h3>
+                                    <p>Clique para ver</p>
+                                </div>
+                                <div class="flip-card-back">
+                                    <h3>Principais Vantagens</h3>
+                                    <ul>
+                                        <li>Maior engajamento dos alunos</li>
+                                        <li>Visualização de conceitos abstratos</li>
+                                        <li>Aprendizado personalizado</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Módulo 4 -->
+                <div id="module-4" class="content-section">
+                    <h2 class="section-title">Módulo 4: REDs para Geometria</h2>
+                    <p>Descubra como utilizar recursos digitais para explorar conceitos geométricos de forma dinâmica.</p>
+                    
+                    <h3 class="subsection-title">Geometria Dinâmica</h3>
+                    <p>Softwares que permitem manipular figuras geométricas e observar propriedades em tempo real.</p>
+                    
+                    <div class="video-container">
+                        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Vídeo sobre Geometria" allowfullscreen></iframe>
+                    </div>
+                    
+                    <h3 class="subsection-title">Materiais de Apoio</h3>
+                    <div class="resource-card">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <i class="fas fa-file-pdf resource-icon"></i>
+                                <span>Atividades de Geometria com Software de Desenho</span>
+                            </div>
+                            <button class="btn btn-resource">
+                            <i class="fas fa-download me-1"></i> Baixar PDF
+                            </button>
+                        </div>
+                    </div>
+                    <h3 class="subsection-title">Infográfico de apoio</h3>
+                    <!-- Div para Exibição de Imagem -->
+                    <div class="image-container">
+                        <h5>Recursos Visuais para Matemática</h5>
+                        <div class="image-wrapper">
+                            <img src="img/2015214_270475-P5IY4O-122.jpg" alt="Recursos visuais para ensino de matemática" class="content-image" width="320" height="250">
+                            <div class="image-overlay">
+                                <p>Figura 1: Exemplo de recurso visual para geometria</p>
+                            </div>
+                        </div>
+                        <p class="image-caption">Utilize imagens como esta para ilustrar conceitos matemáticos de forma mais engaging.</p>
+                    </div>
+                </div>
+                
+                <!-- Módulo 5 -->
+                <div id="module-5" class="content-section">
+                    <h2 class="section-title">Módulo 5: Gamificação em Matemática</h2>
+                    <p>Aprenda a utilizar elementos de jogos para tornar o aprendizado de matemática mais engajador.</p>
+                    
+                    <h3 class="subsection-title">Elementos de Gamificação</h3>
+                    <p>Como implementar sistemas de pontos, rankings, desafios e recompensas no ensino de matemática.</p>
+                    
+                    <div class="video-container">
+                        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Vídeo sobre Gamificação" allowfullscreen></iframe>
+                    </div>
+                    
+                    <h3 class="subsection-title">Materiais de Apoio</h3>
+                    <div class="resource-card">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <i class="fas fa-file-pdf resource-icon"></i>
+                                <span>Exemplos de Jogos Matemáticos</span>
+                            </div>
+                            <button class="btn btn-resource">
+                            <i class="fas fa-download me-1"></i> Baixar PDF
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <h5>REDs Matemática</h5>
+                        <p>Curso online para capacitação de professores no uso de Recursos Educacionais Digitais para o ensino de matemática.</p>
+                        <div class="social-icons mt-3">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-6 mb-4">
+                        <h5>Links Rápidos</h5>
+                        <ul class="footer-links">
+                            <li><a href="#" id="footer-home">Início</a></li>
+                            <li><a href="#" id="footer-about">Sobre</a></li>
+                            <li><a href="#" id="footer-modules">Módulos</a></li>
+                            <li><a href="#" id="footer-contact">Contato</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <h5>Módulos</h5>
+                        <ul class="footer-links">
+                            <li><a href="#" class="footer-module-link" data-module="1">Introdução aos REDs</a></li>
+                            <li><a href="#" class="footer-module-link" data-module="2">REDs para Álgebra</a></li>
+                            <li><a href="#" class="footer-module-link" data-module="3">REDs para Estatística</a></li>
+                            <li><a href="#" class="footer-module-link" data-module="4">REDs para Geometria</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <h5>Contato</h5>
+                        <ul class="footer-links">
+                            <li><i class="fas fa-envelope me-2"></i> contato@redsmatematica.com</li>
+                            <li><i class="fas fa-phone me-2"></i> (11) 99999-9999</li>
+                            <li><i class="fas fa-map-marker-alt me-2"></i> São Paulo, SP</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="copyright">
+                    <p>&copy; 2023 REDs Matemática. Todos os direitos reservados.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+    <!-- Modal Sobre -->
+    <div class="modal fade" id="aboutModal" tabindex="-1" aria-labelledby="aboutModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="aboutModalLabel">Sobre o Curso REDs para Matemática</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <h4>O que é este curso?</h4>
+                    <p>Este curso foi desenvolvido para capacitar professores no uso de Recursos Educacionais Digitais (REDs) para o ensino de Matemática. Através de uma abordagem prática e inovadora, oferecemos ferramentas e estratégias para tornar o aprendizado mais dinâmico e eficaz.</p>
+                    
+                    <h4>Objetivos do Curso</h4>
+                    <ul>
+                        <li>Apresentar os conceitos fundamentais dos REDs</li>
+                        <li>Fornecer ferramentas práticas para aplicação em sala de aula</li>
+                        <li>Promover a integração entre tecnologia e ensino de matemática</li>
+                        <li>Oferecer recursos para criação de aulas mais interativas</li>
+                    </ul>
+                    
+                    <h4>Público-Alvo</h4>
+                    <p>Professores de matemática do ensino fundamental e médio, coordenadores pedagógicos e estudantes de licenciatura em matemática.</p>
+                    
+                    <h4>Metodologia</h4>
+                    <p>O curso combina teoria e prática, com videoaulas, materiais de apoio, atividades interativas e quizzes de verificação. Cada módulo é organizado para permitir um aprendizado progressivo e aplicável.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+                    <button type="button" class="btn btn-primary" id="startCourseFromModal">Começar o Curso</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
